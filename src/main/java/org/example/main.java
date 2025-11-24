@@ -3,6 +3,8 @@ package org.example;
 import java.util.List;
 import java.util.Scanner;
 
+//Autor:Ion Madan
+//Clase principal donde se ejecuta el programa
 public class main {
 
     public static void main(String[] args) {

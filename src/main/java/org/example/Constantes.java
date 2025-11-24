@@ -1,5 +1,8 @@
 package org.example;
 
+
+//Autor:Ion Madan
+//Clase que recoge todas las constantes de del main para así poder utilizarlas sin tener mucho código de por medio
 public class Constantes {
 
 
