@@ -1,5 +1,11 @@
 package org.example;
 
+/** Esta es una clase en la que se alojan cadenas de texto que se imprimen en la clase Main.
+ * En este caso en concreto incluye el texto que aparece en el menú de la aplicación,
+ * así como los resultados de cada opción del menú.
+ * @author Miguel Rincones
+ */
+
 public class Constantes {
 
     public static final String AGENDA = "\n=== AGENDA ===";

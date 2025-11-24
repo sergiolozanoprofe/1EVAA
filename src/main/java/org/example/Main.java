@@ -4,6 +4,11 @@ package org.example;
 import java.util.List;
 import java.util.Scanner;
 
+/**Esta es la clase que "interactúa" directamente con el usuario, es donde se muestra el menú y permite al usuario
+ * introducir una opción para ejecutar una opción dentro de la aplicación.
+ * @author Miguel Rincones
+ */
+
 public class Main {
 
     public static void main(String[] args) {
@@ -13,6 +18,10 @@ public class Main {
         boolean salir = false;
 
         while (!salir) {
+
+            /**
+             * Aquí se imprime el menú de acceso a la aplicación
+             */
 
             menuExtraido();
 
