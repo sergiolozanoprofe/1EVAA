@@ -20,8 +20,8 @@ public class main {
 
             System.out.println(java.AGENDA);
             System.out.println(java.X);
-            System.out.println(java.BUSCAR POR DIA);
-            System.out.println(java.BUSCAR POR NOMBRE);
+            System.out.println(java.BUSCAR_POR_DIA);
+            System.out.println(java.BUSCAR_POR_NOMBRE);
             System.out.println(java.AÑADIR);
             System.out.println(java.ELIMINAR);
             System.out.println(java.SALIR);

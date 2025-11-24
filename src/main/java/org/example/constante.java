@@ -3,8 +3,8 @@ package org.example;
 public class constante{
     public static final String AGENDA = "constante.java.AGENDA";
     public static final String X = "constante.java.X";
-    public static final String POR DIA= "2. Buscar por día";
-    public static final String BUSCAR POR NOMBRE= "3. Buscar por nombre";
+    public static final String POR_DIA = "2. Buscar por día";
+    public static final String BUSCAR_POR_NOMBRE= "3. Buscar por nombre";
     public static final String AÑADIR= "4. Añadir";
     public static final String ELIMINAR = "5. Eliminar";
     public static final String SALIR = "6. Salir";

@@ -6,7 +6,7 @@ public class cumpleAgenda{
     private int DIA;
     private int MES;
 
-    public cumple_agenda(String ,name int dia, int mes) {
+    public cumple_agenda(String nombre, int dia, int mes) {
         this.NAME = nombre;
         this.DIA = dia;
         this.MES = mes;
