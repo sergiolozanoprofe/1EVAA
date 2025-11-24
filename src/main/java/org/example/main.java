@@ -38,12 +38,9 @@ public class main {
                     break;
 
                 case "2":
-                    System.out.print("Día: ");
+                    System.out.print(Constantes.DÍA);
                     int DIA = Integer.parseInt(sc.nextLine());
                     List<Cumple_Agenda> porDia = repo.BuscarPorDia(DIA);
-                    System.out.print(Constantes.DÍA);
-                    int DIA = Integer.parseInt(SC.nextLine());
-                    List<cumple_agenda> porDia = REPO.BuscarPorDia(DIA);
 
                     if (porDia.isEmpty()) {
                         System.out.println(Constantes.SIN_RESULTADOS);
@@ -55,12 +52,9 @@ public class main {
                     break;
 
                 case "3":
-                    System.out.print("Nombre: ");
+                    System.out.print(Constantes.NOMBRE);
                     String NOMBRE_BUSCAR = sc.nextLine();
                     Cumple_Agenda encontrado = repo.BuscarPorNombre(NOMBRE_BUSCAR);
-                    System.out.print(Constantes.NOMBRE);
-                    String NOMBRE_BUSCAR = SC.nextLine();
-                    cumple_agenda encontrado = REPO.BuscarPorNombre(NOMBRE_BUSCAR);
 
                     if (encontrado == null) {
                         System.out.println(Constantes.NO_ENCONTRADO);
@@ -72,28 +66,19 @@ public class main {
 
                 case "4":
                     System.out.print(Constantes.NOMBRE_2);
-                    String NOMBRE = SC.nextLine();
-                    System.out.print(Constantes.DÍA_4);
-                    int D = Integer.parseInt(SC.nextLine());
-                    System.out.print(Constantes.MES);
-                    int M = Integer.parseInt(SC.nextLine());
-                    System.out.print("Nombre: ");
                     String NOMBRE = sc.nextLine();
-                    System.out.print("Día: ");
+                    System.out.print(Constantes.DÍA_4);
                     int D = Integer.parseInt(sc.nextLine());
-                    System.out.print("Mes: ");
+                    System.out.print(Constantes.MES);
                     int M = Integer.parseInt(sc.nextLine());
 
                     repo.AddCumple(new Cumple_Agenda(NOMBRE, D, M));
                     break;
 
                 case "5":
-                    System.out.print("Nombre a eliminar: ");
+                    System.out.print(Constantes.NOMBRE_A_ELIMINAR);
                     String NOMBRE_ELIM = sc.nextLine();
                     repo.EliminarPorNombre(NOMBRE_ELIM);
-                    System.out.print(Constantes.NOMBRE_A_ELIMINAR);
-                    String NOMBRE_ELIM = SC.nextLine();
-                    REPO.EliminarPorNombre(NOMBRE_ELIM);
                     break;
 
                 case "6":
