@@ -57,7 +57,7 @@ public class Main {
     }
 
     private static void eliminar(Scanner sc, CumpleRepository repo) {
-        System.out.print("Nombre a eliminar: ");
+        System.out.print(Constantes.NOMBRE_A_ELIMINAR);
         String nombreElim = sc.nextLine();
         repo.eliminarPorNombre(nombreElim);
     }
@@ -65,21 +65,21 @@ public class Main {
     private static void anadir(Scanner sc, CumpleRepository repo) {
         System.out.print("Nombre: ");
         String nombre = sc.nextLine();
-        System.out.print("Día: ");
+        System.out.print(Constantes.DIA);
         int d = Integer.parseInt(sc.nextLine());
-        System.out.print("Mes: ");
+        System.out.print(Constantes.MES);
         int m = Integer.parseInt(sc.nextLine());
 
         repo.addCumple(new CumpleAgenda(nombre, d, m));
     }
 
     private static void buscarPorNombre(Scanner sc, CumpleRepository repo) {
-        System.out.print("Nombre: ");
+        System.out.print(Constantes.NOMBRE);
         String nombreBuscar = sc.nextLine();
         CumpleAgenda encontrado = repo.buscarPorNombre(nombreBuscar);
 
         if (encontrado == null) {
-            System.out.println("No encontrado.");
+            System.out.println(Constantes.NO_ENCONTRADO);
         } else {
             System.out.println(encontrado.getNombre() + ": " +
                     encontrado.getDia() + "/" + encontrado.getMes());
@@ -87,12 +87,12 @@ public class Main {
     }
 
     private static void buscarPorDia(Scanner sc, CumpleRepository repo) {
-        System.out.print("Día: ");
+        System.out.print(Constantes.DIA);
         int dia = Integer.parseInt(sc.nextLine());
         List<CumpleAgenda> porDia = repo.buscarPorDia(dia);
 
         if (porDia.isEmpty()) {
-            System.out.println("Sin resultados.");
+            System.out.println(Constantes.SIN_RESULTADOS);
         } else {
             for (CumpleAgenda c : porDia) {
                 System.out.println(c.getNombre() + ": " + c.getDia() + "/" + c.getMes());
@@ -103,7 +103,7 @@ public class Main {
     private static void listar(CumpleRepository repo) {
         List<CumpleAgenda> lista = repo.getLista();
         if (lista.isEmpty()) {
-            System.out.println("Vacío.");
+            System.out.println(Constantes.VACIO);
         } else {
             for (CumpleAgenda c : lista) {
                 System.out.println(c.getNombre() + ": " + c.getDia() + "/" + c.getMes());
@@ -112,13 +112,13 @@ public class Main {
     }
 
     private static void menuExtraido() {
-        System.out.println("\n=== AGENDA ===");
-        System.out.println("1. Listar");
-        System.out.println("2. Buscar por día");
-        System.out.println("3. Buscar por nombre");
-        System.out.println("4. Añadir");
-        System.out.println("5. Eliminar");
-        System.out.println("6. Salir");
-        System.out.print("Opción: ");
+        System.out.println(Constantes.AGENDA);
+        System.out.println(Constantes.LISTAR);
+        System.out.println(Constantes.BUSCAR_POR_DIA);
+        System.out.println(Constantes.BUSCAR_POR_NOMBRE);
+        System.out.println(Constantes.ANADIR);
+        System.out.println(Constantes.ELIMINAR);
+        System.out.println(Constantes.SALIR);
+        System.out.print(Constantes.OPCION);
     }
 }
