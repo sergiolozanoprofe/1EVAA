@@ -3,15 +3,15 @@ package org.example;
 import java.util.List;
 import java.util.Scanner;
 
-public class main {
+public class Main {
 
     public static void main(String[] args) {
 
-        cumple_repository REPO = new cumple_repository();
-        Scanner SC = new Scanner(System.in);
-        boolean SALIR = false;
+        CumpleRepository repo = new CumpleRepository();
+        Scanner sc = new Scanner(System.in);
+        boolean salir = false;
 
-        while (!SALIR) {
+        while (!salir) {
 
             System.out.println("\n=== AGENDA ===");
             System.out.println("1. Listar");
@@ -22,67 +22,67 @@ public class main {
             System.out.println("6. Salir");
             System.out.print("Opción: ");
 
-            String opcion = SC.nextLine();
+            String opcion = sc.nextLine();
 
             switch (opcion) {
 
                 case "1":
-                    List<cumple_agenda> lista = REPO.GetLista();
+                    List<cumpleAgenda> lista = repo.getLista();
                     if (lista.isEmpty()) {
                         System.out.println("Vacío.");
                     } else {
-                        for (cumple_agenda c : lista) {
-                            System.out.println(c.GetNombre() + ": " + c.GetDia() + "/" + c.GetMes());
+                        for (cumpleAgenda c : lista) {
+                            System.out.println(c.getNombre() + ": " + c.getDia() + "/" + c.getMes());
                         }
                     }
                     break;
 
                 case "2":
                     System.out.print("Día: ");
-                    int DIA = Integer.parseInt(SC.nextLine());
-                    List<cumple_agenda> porDia = REPO.BuscarPorDia(DIA);
+                    int DIA = Integer.parseInt(sc.nextLine());
+                    List<cumpleAgenda> porDia = repo.buscarPorDia(DIA);
 
                     if (porDia.isEmpty()) {
                         System.out.println("Sin resultados.");
                     } else {
-                        for (cumple_agenda c : porDia) {
-                            System.out.println(c.GetNombre() + ": " + c.GetDia() + "/" + c.GetMes());
+                        for (cumpleAgenda c : porDia) {
+                            System.out.println(c.getNombre() + ": " + c.getDia() + "/" + c.getMes());
                         }
                     }
                     break;
 
                 case "3":
                     System.out.print("Nombre: ");
-                    String NOMBRE_BUSCAR = SC.nextLine();
-                    cumple_agenda encontrado = REPO.BuscarPorNombre(NOMBRE_BUSCAR);
+                    String NOMBRE_BUSCAR = sc.nextLine();
+                    cumpleAgenda encontrado = repo.BuscarPorNombre(NOMBRE_BUSCAR);
 
                     if (encontrado == null) {
                         System.out.println("No encontrado.");
                     } else {
-                        System.out.println(encontrado.GetNombre() + ": " +
-                                encontrado.GetDia() + "/" + encontrado.GetMes());
+                        System.out.println(encontrado.getNombre() + ": " +
+                                encontrado.getDia() + "/" + encontrado.getMes());
                     }
                     break;
 
                 case "4":
                     System.out.print("Nombre: ");
-                    String NOMBRE = SC.nextLine();
+                    String NOMBRE = sc.nextLine();
                     System.out.print("Día: ");
-                    int D = Integer.parseInt(SC.nextLine());
+                    int D = Integer.parseInt(sc.nextLine());
                     System.out.print("Mes: ");
-                    int M = Integer.parseInt(SC.nextLine());
+                    int M = Integer.parseInt(sc.nextLine());
 
-                    REPO.AddCumple(new cumple_agenda(NOMBRE, D, M));
+                    repo.addcumple(new cumpleAgenda(NOMBRE, D, M));
                     break;
 
                 case "5":
                     System.out.print("Nombre a eliminar: ");
-                    String NOMBRE_ELIM = SC.nextLine();
-                    REPO.EliminarPorNombre(NOMBRE_ELIM);
+                    String NOMBRE_ELIM = sc.nextLine();
+                    repo.eliminarPorNombre(NOMBRE_ELIM);
                     break;
 
                 case "6":
-                    SALIR = true;
+                    salir = true;
                     break;
             }
         }
