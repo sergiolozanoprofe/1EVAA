@@ -5,18 +5,18 @@ import java.util.List;
 
 public class CumpleRepository {
 
-    private List<CumpleAgenda> LISTA = new ArrayList<>();
+    private List<CumpleAgenda> lista = new ArrayList<>();
 
-    public List<CumpleAgenda> GetLista() {
-        return LISTA;
+    public List<CumpleAgenda> getLista() {
+        return lista;
     }
 
-    public void AddCumple(CumpleAgenda cumple) {
-        LISTA.add(cumple);
+    public void addCumple(CumpleAgenda cumple) {
+        lista.add(cumple);
     }
 
-    public CumpleAgenda BuscarPorNombre(String nombre) {
-        for (CumpleAgenda c : LISTA) {
+    public CumpleAgenda buscarPorNombre(String nombre) {
+        for (CumpleAgenda c : lista) {
             if (c.getNombre().equalsIgnoreCase(nombre)) {
                 return c;
             }
@@ -24,9 +24,9 @@ public class CumpleRepository {
         return null;
     }
 
-    public List<CumpleAgenda> BuscarPorDia(int dia) {
+    public List<CumpleAgenda> buscarPorDia(int dia) {
         List<CumpleAgenda> resultado = new ArrayList<>();
-        for (CumpleAgenda c : LISTA) {
+        for (CumpleAgenda c : lista) {
             if (c.getDia() == dia) {
                 resultado.add(c);
             }
@@ -34,10 +34,10 @@ public class CumpleRepository {
         return resultado;
     }
 
-    public boolean EliminarPorNombre(String nombre) {
-        CumpleAgenda encontrado = BuscarPorNombre(nombre);
+    public boolean eliminarPorNombre(String nombre) {
+        CumpleAgenda encontrado = buscarPorNombre(nombre);
         if (encontrado != null) {
-            LISTA.remove(encontrado);
+            lista.remove(encontrado);
             return true;
         }
         return false;

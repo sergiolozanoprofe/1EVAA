@@ -27,7 +27,7 @@ public class Main {
             switch (opcion) {
 
                 case "1":
-                    List<CumpleAgenda> lista = repo.GetLista();
+                    List<CumpleAgenda> lista = repo.getLista();
                     if (lista.isEmpty()) {
                         System.out.println("Vacío.");
                     } else {
@@ -40,7 +40,7 @@ public class Main {
                 case "2":
                     System.out.print("Día: ");
                     int dia = Integer.parseInt(sc.nextLine());
-                    List<CumpleAgenda> porDia = repo.BuscarPorDia(dia);
+                    List<CumpleAgenda> porDia = repo.buscarPorDia(dia);
 
                     if (porDia.isEmpty()) {
                         System.out.println("Sin resultados.");
@@ -54,7 +54,7 @@ public class Main {
                 case "3":
                     System.out.print("Nombre: ");
                     String nombreBuscar = sc.nextLine();
-                    CumpleAgenda encontrado = repo.BuscarPorNombre(nombreBuscar);
+                    CumpleAgenda encontrado = repo.buscarPorNombre(nombreBuscar);
 
                     if (encontrado == null) {
                         System.out.println("No encontrado.");
@@ -72,13 +72,13 @@ public class Main {
                     System.out.print("Mes: ");
                     int m = Integer.parseInt(sc.nextLine());
 
-                    repo.AddCumple(new CumpleAgenda(nombre, d, m));
+                    repo.addCumple(new CumpleAgenda(nombre, d, m));
                     break;
 
                 case "5":
                     System.out.print("Nombre a eliminar: ");
                     String nombreElim = sc.nextLine();
-                    repo.EliminarPorNombre(nombreElim);
+                    repo.eliminarPorNombre(nombreElim);
                     break;
 
                 case "6":
