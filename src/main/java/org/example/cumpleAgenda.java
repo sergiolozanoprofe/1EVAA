@@ -1,19 +1,19 @@
 package org.example;
 
-public class cumple_agenda {
+public class cumpleAgenda{
 
-    private String NOMBRE;
+    private String NAME;
     private int DIA;
     private int MES;
 
-    public cumple_agenda(String nombre, int dia, int mes) {
-        this.NOMBRE = nombre;
+    public cumple_agenda(String ,name int dia, int mes) {
+        this.NAME = nombre;
         this.DIA = dia;
         this.MES = mes;
     }
 
-    public String GetNombre() {
-        return NOMBRE;
+    public String GetNmae() {
+        return NAME;
     }
 
     public int GetDia() {

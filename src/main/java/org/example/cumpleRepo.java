@@ -3,7 +3,7 @@ package org.example;
 import java.util.ArrayList;
 import java.util.List;
 
-public class cumple_repository {
+public class cumpleRepo{
 
     private List<cumple_agenda> LISTA = new ArrayList<>();
 
