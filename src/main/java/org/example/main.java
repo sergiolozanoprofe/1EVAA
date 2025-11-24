@@ -13,14 +13,14 @@ public class main {
 
         while (!SALIR) {
 
-            System.out.println("\n=== AGENDA ===");
-            System.out.println("1. Listar");
-            System.out.println("2. Buscar por día");
-            System.out.println("3. Buscar por nombre");
-            System.out.println("4. Añadir");
-            System.out.println("5. Eliminar");
-            System.out.println("6. Salir");
-            System.out.print("Opción: ");
+            System.out.println(Constantes.AGENDA);
+            System.out.println(Constantes.LISTAR);
+            System.out.println(Constantes.BUSCAR_POR_DÍA);
+            System.out.println(Constantes.BUSCAR_POR_NOMBRE);
+            System.out.println(Constantes.AÑADIR);
+            System.out.println(Constantes.ELIMINAR);
+            System.out.println(Constantes.SALIR);
+            System.out.print(Constantes.OPCIÓN);
 
             String opcion = SC.nextLine();
 
@@ -29,7 +29,7 @@ public class main {
                 case "1":
                     List<cumple_agenda> lista = REPO.GetLista();
                     if (lista.isEmpty()) {
-                        System.out.println("Vacío.");
+                        System.out.println(Constantes.VACÍO);
                     } else {
                         for (cumple_agenda c : lista) {
                             System.out.println(c.GetNombre() + ": " + c.GetDia() + "/" + c.GetMes());
@@ -38,12 +38,12 @@ public class main {
                     break;
 
                 case "2":
-                    System.out.print("Día: ");
+                    System.out.print(Constantes.DÍA);
                     int DIA = Integer.parseInt(SC.nextLine());
                     List<cumple_agenda> porDia = REPO.BuscarPorDia(DIA);
 
                     if (porDia.isEmpty()) {
-                        System.out.println("Sin resultados.");
+                        System.out.println(Constantes.SIN_RESULTADOS);
                     } else {
                         for (cumple_agenda c : porDia) {
                             System.out.println(c.GetNombre() + ": " + c.GetDia() + "/" + c.GetMes());
@@ -52,12 +52,12 @@ public class main {
                     break;
 
                 case "3":
-                    System.out.print("Nombre: ");
+                    System.out.print(Constantes.NOMBRE);
                     String NOMBRE_BUSCAR = SC.nextLine();
                     cumple_agenda encontrado = REPO.BuscarPorNombre(NOMBRE_BUSCAR);
 
                     if (encontrado == null) {
-                        System.out.println("No encontrado.");
+                        System.out.println(Constantes.NO_ENCONTRADO);
                     } else {
                         System.out.println(encontrado.GetNombre() + ": " +
                                 encontrado.GetDia() + "/" + encontrado.GetMes());
@@ -65,18 +65,18 @@ public class main {
                     break;
 
                 case "4":
-                    System.out.print("Nombre: ");
+                    System.out.print(Constantes.NOMBRE_2);
                     String NOMBRE = SC.nextLine();
-                    System.out.print("Día: ");
+                    System.out.print(Constantes.DÍA_4);
                     int D = Integer.parseInt(SC.nextLine());
-                    System.out.print("Mes: ");
+                    System.out.print(Constantes.MES);
                     int M = Integer.parseInt(SC.nextLine());
 
                     REPO.AddCumple(new cumple_agenda(NOMBRE, D, M));
                     break;
 
                 case "5":
-                    System.out.print("Nombre a eliminar: ");
+                    System.out.print(Constantes.NOMBRE_A_ELIMINAR);
                     String NOMBRE_ELIM = SC.nextLine();
                     REPO.EliminarPorNombre(NOMBRE_ELIM);
                     break;
