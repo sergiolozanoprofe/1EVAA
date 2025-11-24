@@ -8,3 +8,5 @@ Examen 1EVA de: Sergio Lozano
 mezclada la rama RENOM
 
 mezclada rama CONST
+
+sin mezclar FACT
