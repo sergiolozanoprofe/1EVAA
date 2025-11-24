@@ -9,4 +9,4 @@ mezclada la rama RENOM
 
 mezclada rama CONST
 
-sin mezclar FACT
+mezclada rama REFACT

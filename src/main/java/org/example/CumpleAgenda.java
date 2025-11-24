@@ -1,12 +1,12 @@
 package org.example;
 
-public class cumpleAgenda {
+public class CumpleAgenda {
 
     private String nombre;
     private int dia;
     private int mes;
 
-    public cumpleAgenda(String nombre, int dia, int mes) {
+    public CumpleAgenda(String nombre, int dia, int mes) {
         this.nombre = nombre;
         this.dia = dia;
         this.mes = mes;
